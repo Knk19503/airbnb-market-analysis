@@ -60,6 +60,8 @@ Check: 10,612 - 10 - 82 - 268 = 10,252. Reconciles: True.
 | Median reviews in last 12 months | 0 | 4 |
 | Median estimated occupancy (nights) | 0 | 31 |
 | Entire homes | 93.3% | 74.6% |
+
+
 Most unpriced listings look dormant. Still, 4,502 of 6,277 active listings have a price (71.7%),
 so price and revenue figures cover about 72% of active listings. The reason for missing price is
 not confirmed in the data dictionary. The pattern is consistent with listings that had no open
