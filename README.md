@@ -19,7 +19,8 @@ Raw data is not included (see Inside Airbnb for download).
 - Review activity peaks in April-May and September-October and is lowest in December-February.
 
 ## Limitations
-- Estimated revenue is a model, not actual income, and excludes costs and taxes.
+- Estimated revenue = asking price on the snapshot date x Inside Airbnb's estimated occupancy nights (checked, exact match). It is a model estimate, not actual income, and excludes costs and taxes.
+- Centrum's lead comes from higher estimated occupancy (median 148 and 86 nights), not higher prices.
 - 28% of active listings have no price and are excluded from price and revenue figures.
 - Single snapshot; no trends. Reviews undercount earlier months.
 
